@@ -16,6 +16,7 @@ Design system and decision records for [karthik.nz](https://karthik.nz), the per
 - [0010: Site structure and navigation](Decisions-0010-site-structure-and-navigation)
 - [0011: Icons, monogram and analytics](Decisions-0011-icons-identity-analytics)
 - [0012: Brand assets generated in code; Canva for the photo](Decisions-0012-assets-generated-in-code)
+- [0013: Search visibility and security headers](Decisions-0013-search-and-security-headers)
 
 ## Design
 
