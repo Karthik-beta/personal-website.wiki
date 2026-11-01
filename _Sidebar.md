@@ -13,6 +13,12 @@
 - [0011: Icons, monogram and analytics](Decisions-0011-icons-identity-analytics)
 - [0012: Brand assets generated in code; Canva for the photo](Decisions-0012-assets-generated-in-code)
 - [0013: Search visibility and security headers](Decisions-0013-search-and-security-headers)
+- [0014: The resume opens in a new tab](Decisions-0014-resume-opens-in-new-tab)
+- [0015: Google Analytics for clicks and behaviour](Decisions-0015-google-analytics)
+- [0016: The resume is a page, with evidence beside each line](Decisions-0016-resume-as-a-page)
+- [0017: An open-source page with live data](Decisions-0017-open-source-page)
+- [0018: Contributions as a status ledger; activity from 1 October](Decisions-0018-contributions-ledger-and-activity)
+- [0019: Four easter eggs, each where only a curious visitor looks](Decisions-0019-easter-eggs)
 
 ## Design
 
@@ -28,3 +34,4 @@
 - [10: Accessibility](Design-10-accessibility)
 - [11: Performance and SEO](Design-11-performance-and-seo)
 - [12: Pre-launch polish checklist](Design-12-polish-checklist)
+- [13: Open source page](Design-13-open-source)
