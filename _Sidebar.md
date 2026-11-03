@@ -19,6 +19,12 @@
 - [0017: An open-source page with live data](Decisions-0017-open-source-page)
 - [0018: Contributions as a status ledger; activity from 1 October](Decisions-0018-contributions-ledger-and-activity)
 - [0019: Four easter eggs, each where only a curious visitor looks](Decisions-0019-easter-eggs)
+- [0020: Contributions that keep growing](Decisions-0020-contributions-at-scale)
+- [0021: Markdown versions of the pages, and llms.txt](Decisions-0021-markdown-for-agents)
+- [0022: Discovery signals for agents and Bing](Decisions-0022-discovery-signals)
+- [0023: A read-only MCP server](Decisions-0023-mcp-server)
+- [0024: Listing the MCP server in the official MCP Registry](Decisions-0024-mcp-registry-listing)
+- [0025: "Ask your AI about me" links](Decisions-0025-ask-your-ai)
 
 ## Design
 
@@ -35,3 +41,4 @@
 - [11: Performance and SEO](Design-11-performance-and-seo)
 - [12: Pre-launch polish checklist](Design-12-polish-checklist)
 - [13: Open source page](Design-13-open-source)
+- [14: Access for AI agents and search](Design-14-agent-access)
