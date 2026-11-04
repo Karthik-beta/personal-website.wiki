@@ -25,6 +25,7 @@
 - [0023: A read-only MCP server](Decisions-0023-mcp-server)
 - [0024: Listing the MCP server in the official MCP Registry](Decisions-0024-mcp-registry-listing)
 - [0025: "Ask your AI about me" links](Decisions-0025-ask-your-ai)
+- [0026: Quoting a recommendation in the story](Decisions-0026-quoting-a-recommendation)
 
 ## Design
 
