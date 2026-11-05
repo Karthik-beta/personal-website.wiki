@@ -30,6 +30,7 @@ Design system and decision records for [karthik.nz](https://karthik.nz), the per
 - [0024: Listing the MCP server in the official MCP Registry](Decisions-0024-mcp-registry-listing)
 - [0025: "Ask your AI about me" links](Decisions-0025-ask-your-ai)
 - [0026: Quoting a recommendation in the story](Decisions-0026-quoting-a-recommendation)
+- [0027: Leading readers into the case studies](Decisions-0027-leading-readers-into-case-studies)
 
 ## Design
 
